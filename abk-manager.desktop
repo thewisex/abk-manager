@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=ABK Manager
+Comment=Manage Auto Backup Daemon watched paths, status, and Git auto-push
+Exec=/home/test/Documents/Program/personal/apps/abk-manager/run-abk-manager.sh
+Icon=abk-manager
+Terminal=false
+Categories=Utility;System;
+StartupNotify=true
